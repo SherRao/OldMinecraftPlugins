@@ -1,0 +1,15 @@
+name: Default_Bukkit_Plugin
+version: X.X_MC-X.X.X
+description: Default_Bukkit_Plugin
+author: SherRao
+
+main: tk.sherrao.bukkit.dbp.Default_Bukkit_Plugin
+prefix: Default_Bukkit_Plugin
+database: false
+
+commands:
+    example:
+        description: Loads up the Kit GUI 
+        aliases: [ kits, kitmenu, kitsmenu ] 
+        
+        

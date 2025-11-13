@@ -1,0 +1,8 @@
+name: InventoryFullReminder
+version: 1.2_MC-1.8.8
+description: InventoryFullReminder
+author: SherRao
+
+main: tk.sherrao.bukkit.ifr.InventoryFullReminder
+prefix: InventoryFullReminder
+database: false

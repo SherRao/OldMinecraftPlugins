@@ -1,0 +1,13 @@
+name: ToggleableChatCensor
+version: 1.1_MC-1.8.8
+description: ToggleableChatCensor
+author: SherRao
+
+main: tk.sherrao.spigot.tcs.ToggleableChatCensor
+prefix: ToggleableChatCensor
+database: false
+
+commands:
+    censortoggle:
+        description: "Allows adding in-hand item to whitelist"
+        aliases: [ "ct", "togglechat", "tc" ]

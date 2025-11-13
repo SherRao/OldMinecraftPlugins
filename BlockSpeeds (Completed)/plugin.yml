@@ -1,0 +1,31 @@
+name: BlockSpeeds
+version: 1.0-R1_MC1.7.9
+description: Set speeds for different blocks
+author: SherRao
+
+main: tk.sherrao.bukkit.blockspeeds.BlockSpeeds
+prefix: BlockSpeeds
+database: false
+
+commands:
+    blockspeed:
+        description: Base command for BlockSpeed
+        aliases: [ blockspeeds, blocksp, blsp ] 
+        
+permissions:
+    blockspeed.*:
+        description: Access to all commands for this plugin
+        default: op
+        children: 
+            blockspeed.reload: true
+            blockspeed.info: true
+    
+    blockspeed.reload:
+        description: Enables reloading of the plugin configuration
+        default: false
+        
+    blockspeed.info:
+        description: Enables viewing information about the plugin
+        default: true
+        
+        

@@ -1,0 +1,15 @@
+name: SimpleRepair
+version: 1.0.2
+description: Allows the repairing of items, armor, and tools
+author: SherRao
+
+main: tk.sherrao.bukkit.simplerepair.SimpleRepair
+prefix: SimpleRepair
+database: false
+
+commands:
+    fix:
+        description: Base command for all fix command
+        aliases: [ repair, mend ] 
+        
+        

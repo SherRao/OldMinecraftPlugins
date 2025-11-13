@@ -1,0 +1,286 @@
+###################################
+#                                 #
+#   MineHavocKits - Config File   #
+#                                 #
+#      Developed by SherRao       #
+#                                 #  
+###################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+#
+# [String/Color Codes]
+# Color codes (the '&' symbol) can be used for formatting in strings
+# You can find a list of all color codes here: http://wiki.ess3.net/mc/
+# 
+#
+# [Sound ID's] 
+# Sound ID's can be used where necessary 
+# You can find Sound ID's for each Minecraft version here:
+#
+# (1.7/1.8) https://jd.bukkit.org/org/bukkit/Sound.html 
+# (1.9) https://web.archive.org/web/20150919025029/https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# (Latest) https://hub.spigotmc.org/javadocs/spigot#
+#
+#
+# [Block/Item ID's]
+# Sound/Block ID's can be used where necessary
+# You can find Block/Sound ID's for each item/block here: https://jd.bukkit.org/org/bukkit/Material.html
+#
+
+# Should MineHavocKits be enabled?
+#  Acceptable = [true|false]
+enabled: true
+
+# Should the plugin log all messages or just error messages to the console?
+#  Acceptable = [true|false]
+verbose: true
+
+
+coins:
+
+    money-per-kill: 5
+    
+    killed-player-msg: "&aYou have killed &6&o[killed]! &a&oYou earned &6&o[earned]! &c&o(Balance: [balance])"
+    
+    killed-player-sound: "ENDERMAN_IDLE"
+    
+    balance-check-msg: "&aYou're balance: &6&o[balance]"
+    
+    balance-check-sound: "ARROW_HIT"
+    
+        
+
+##################################################
+# Global configuration for the kit selection GUI #
+##################################################
+#
+gui:
+
+    # The GUI for acquired kits 
+    acquired-kits: 
+        
+        # The item Material
+        item-icon: "CHEST"
+        
+        # The item name
+        item-name: "&aAcquired Kits"
+        
+        # The item lore
+        item-lore: 
+            - "&cRight click to see and equip your kits"
+            
+        # The sound played on opening the GUI
+        open-sound: "BLAZE_DEATH"
+
+    # The GUI for the kit shop
+    kit-shop: 
+
+        # The item Material
+        item-icon: "ENDER_CHEST"
+
+        # The item name
+        item-name: "&aKit Shop"
+            
+        # The item lore
+        item-lore: 
+            - "&cRight click to see available kits for sale"
+
+        # The sound played on opening the GUI
+        open-sound: "BLAZE_DEATH"
+
+
+
+##################################################
+# Global configuration for the kit selection GUI #
+##################################################
+#
+kit-selection:
+
+    # The title of the kit selection GUI
+    kit-selection-title: "&4Chose a Kit"
+
+    # When a player has selected a kit 
+    kit-selection-open-msg: "&aYou have chosen the &6&o[kit] &akit!"
+
+    # When a player has selected a kit 
+    kit-selection-open-sound: "ANVIL_USE"
+   
+    kit-acquired-sound: "EXPLODE"
+   
+    # The icon for each kit 
+    #  Acceptable = [Block/Item ID's]
+    kit-displays: 
+        pvp: "IRON_SWORD"
+        ghost: "GHAST_TEAR"
+        dragon: "DRAGON_EGG"
+        zen: "WATER_BOTTLE"
+        climber: "STRING"
+        suicidal: "TNT"
+        cactus: "CACTUS"
+        assassin: "FEATHER"
+        viper: "TRIPWIRE_HOOK"
+        miner: "IRON_PICKAXE"
+        pyro: "FIREWORK_CHARGE"
+        tank: "DIAMOND_AXE"
+        archer: "BOW"
+        viking: "DIAMOND_HOE"
+        thor: "IRON_HOE"
+        phantom: "DIAMOND_HOE"
+        rider: "SADDLE"
+        switcher: "DIAMOND_HOE"
+        spiderman: "COBWEB"
+        zombie: "SKULL"
+        summoner: "SPAWN_EGG"
+        hades: "DIAMOND_HOE"
+        monk: "DIAMOND_HOE"
+        ninja: "DIAMOND_HOE"
+        fisherman: "FISHING_ROD"
+        hulk: "DIAMOND_HOE"
+    
+    # The display-name for each kit 
+    #  Acceptable = [String/Color Codes]
+    kit-names: 
+        pvp: "&4&lP&cv&4&lP"
+        ghost: "Ghost"
+        dragon: "Dragon"
+        zen: "Zen"
+        climber: "Climber"
+        suicidal: "Suicidal"
+        cactus: "Cactus"
+        assassin: "Assassin"
+        viper: "Viper"
+        miner: "Miner"
+        pyro: "Pyro"
+        tank: "Tank"
+        archer: "Archer"
+        viking: "Viking"
+        thor: "Thor"
+        phantom: "Phantom"
+        rider: "Rider"
+        switcher: "Switcher"
+        spiderman: "Spiderman"
+        zombie: "Zombie"
+        summoner: "Summoner"
+        hades: "Hades"
+        monk: "Monk"
+        ninja: "Ninja"
+        fisherman: "Fisherman"
+        hulk: "Hulk"
+        
+    # The lore for each kit 
+    #  Acceptable = [String/Color Codes]
+    kit-lores: 
+        pvp: 
+            - "&cThis kit provides essential equipment for any Huawhi wannabe!"
+            - "&c(Old Huawhi meme)"
+        
+        ghost:
+            - "&aGeneric kit description"
+        
+        dragon:
+            - "&aGeneric kit description"
+
+        zen: 
+            - "&aGeneric kit description"
+        
+        climber: 
+            - "&aGeneric kit description"
+        
+        suicidal: 
+            - "&aGeneric kit description"
+        
+        cactus: 
+            - "&aGeneric kit description"
+        
+        assassin: 
+            - "&aGeneric kit description"
+        
+        viper: 
+            - "&aGeneric kit description"
+        
+        miner: 
+            - "&aGeneric kit description"
+        
+        pyro: 
+            - "&aGeneric kit description"
+        
+        tank: 
+            - "&aGeneric kit description"
+        
+        archer: 
+            - "&aGeneric kit description"
+        
+        viking: 
+            - "&aGeneric kit description"
+        
+        thor: 
+            - "&aGeneric kit description"
+        
+        phantom: 
+            - "&aGeneric kit description"
+        
+        rider: 
+            - "&aGeneric kit description"
+        
+        switcher: 
+            - "&aGeneric kit description"
+        
+        spiderman: 
+            - "&aGeneric kit description"
+        
+        zombie: 
+            - "&aGeneric kit description"
+        
+        summoner: 
+            - "&aGeneric kit description"
+        
+        hades:
+            - "&aGeneric kit description"
+        
+        monk: 
+            - "&aGeneric kit description"
+        
+        ninja:
+            - "&aGeneric kit description"
+        
+        fisherman: 
+            - "&aGeneric kit description"
+        
+        hulk: 
+            - "&aGeneric kit description"
+        
+    # The availablity of each kit 
+    #  Acceptable = [true|false]
+    kit-availability: 
+        pvp: true
+        ghost: true
+        dragon: false
+        zen: false
+        climber: false
+        suicidal: false
+        cactus: true
+        assassin: true
+        viper: false
+        miner: true
+        pyro: true
+        tank: true
+        archer: true
+        viking: true
+        thor: false
+        phantom: false
+        rider: false
+        switcher: false
+        spiderman: false
+        zombie: false
+        summoner: false
+        hades: false
+        monk: false
+        ninja: true
+        fisherman: false
+        hulk: false
+    
+             
+                

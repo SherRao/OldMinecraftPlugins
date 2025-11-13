@@ -1,0 +1,11 @@
+name: SalvagePlugin
+version: 1.1_MC-1.12.2
+description: SalvagePlugin
+author: SherRao
+
+main: tk.sherrao.bukkit.salvageplugin.SalvagePlugin
+prefix: SalvagePlugin
+database: false
+
+        
+        

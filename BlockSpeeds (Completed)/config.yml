@@ -1,0 +1,72 @@
+#################################
+#                               #
+#   BlockSpeeds - Config File   #
+#                               #
+#     Developed by SherRao      #
+#                               #  
+#################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '§' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+# Perms: 
+#   - blockspeed.reload - Reloads the configuration (access to /blocksp reload)
+#   - blockspeed.info - Displays information (access to /blocksp about/info)
+#
+# Commands:
+# - /blocksp 
+#       aliases: [ blockspeeds, blocksp, blsp ]
+#
+# - /blocksp reload
+# - /blocksp info/about
+#
+
+# Should BlockSpeeds be enabled?
+#  (true/false)
+enabled: true
+
+# General configuration for different block speeds
+speed:
+
+    # Declare all blocks you want to have a speed effect for here
+    blocks:
+        - "49" # Obsidian
+        - "14" # Gold Ore
+        - "19" # Sponge
+        - "35:3" # Some Wool (forgot color)
+        - "35:4" # Some Other Woll (forgot color)
+        
+    # Define each block ID with it's specific speed here
+    #  (Speeds range from -1 to 1, -1 being no movement, and 1 being maximum movement)
+    #  (Any blocks here that aren't declared above will be ignored!)
+    #  (These speeds go in the same order as the blocks at the top)
+    speeds:
+        - -1 
+        - 1
+        - 0.527
+        - 0.4
+        - 1
+    
+# General configuration for global-messages
+messages:
+    
+    # Messages sent to a player on a command
+    commands:
+    
+        # When the player has no permission to execute a command
+        no-perms: "&4You don't have permission to do that! Contact an administrator if you believe this is an error!"
+    
+        # When the player hasn't specified enough arguments
+        not-enough-args: "&cYou haven't specified enough args! Try doing &o/blockspeed <reload/info/about>"  
+    
+        # When the player hasn't specified any arguments
+        no-args: "&cYou haven't specified any arguments! Try doing &o/blockspeed <reload/info/about>"
+        
+        # When the player has successfully reloaded the configuration
+        reload: "&aBlockSpeeds has been reloaded!"
+        

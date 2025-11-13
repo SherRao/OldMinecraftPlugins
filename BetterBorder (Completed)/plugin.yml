@@ -1,0 +1,15 @@
+name: BetterBorder
+version: 1.4.5_MC-1.8.8
+description: Enables customization of the worldborder
+author: SherRao
+
+main: tk.sherrao.bukkit.betterborder.BetterBorder
+prefix: BetterBorder
+database: false
+
+commands:
+    border:
+        description: Enables customization of the worldborder
+        aliases: [ betterborder, bb, b ]
+        
+        

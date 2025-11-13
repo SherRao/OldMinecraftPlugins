@@ -1,0 +1,17 @@
+name: BetterBaltop
+version: 1.2.1_MC-1.8.8
+description: BetterBaltop
+author: SherRao
+
+main: tk.sherrao.bukkit.bbt.BetterBaltop
+prefix: BetterBaltop
+database: false
+
+commands:
+    baltop:
+        description: Displays top balance-holding players
+        aliases: [ balancetop, ballead ] 
+        
+        
+        
+        

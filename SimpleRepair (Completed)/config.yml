@@ -1,0 +1,134 @@
+##################################
+#                                #
+#   SimpleRepair - Config File   #
+#                                #
+#      Developed by SherRao      #
+#                                #  
+##################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '&' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+
+# Should SimpleRepair be enabled?
+#  (true/false)
+enabled: true
+
+
+
+# Global configuration for repairs
+repair:
+
+    # Cost of each command execution, can be set to '-1' to disable
+    #  (Decimal values)
+    cost:
+        hand: 50.0
+        all: 100.0
+        
+    # Delay of either command for use, can be set to '-1' to disable
+    #  (Whole SECONDS values)
+    cooldown:
+        hand: 300 # 5 minutes
+        all: 1800 # 30 minutes
+
+    # If a player types '/fix' without anything after, should it '/fix hand' or '/fix help'?
+    #  ("hand" or "help")
+    base-fix-command-triggers: "help"
+
+    # The help menu for '/fix help' 
+    #  ("[alias]" -> This gets replaced with "mend"/"repair"/"fix" depending on what was used)
+    help-menu:
+        - "&a-----{ &6SimpleRepair - Developed by SherRao &a}-----"
+        - ""
+        - "&c&o '/[alias] help' &a- Displays this help menu"
+        - "&c&o '/[alias] hand' &a- Attempts to repair the item that's in your hand "
+        - "&c&o '/[alias] all' &a- Attempts to repair all items that are in your inventory"
+        - ""
+        - "&a-----------------------------------------------------"
+
+
+
+# Global configuration for plugin-sounds
+# (Sound ID's can be found at the top of this file)
+sounds:
+
+    # Played when a player executes a command
+    command:
+        
+        # When a player successfully executes a command
+        success:
+            repair-hand: "ANVIL_USE"
+            repair-all: "ANVIL_USE"
+            repair-help: "ARROW_HIT"
+        
+        # When a player fails to execute a command
+        failure:
+            repair-hand: "BAT_DEATH"
+            repair-all: "BAT_DEATH"
+            repair-help: "BAT_DEATH"
+        
+        
+
+# Global configuration for plugin-messages
+# (Text formatting can be found at the top of this file) 
+messages:
+
+    # Messages sent when a cooldown is still active
+    cooldown:
+    
+        # How to display dates in messages
+        # CASE SENSITIVE! ( "[d]" = Day(s), "[h]" = Hour(s), "[m]" = Minute(s), "[s]" = Second(s) )
+        time-format: "[d] Day(s), [h] Hour(s), [m] Minute(s) and [s] Second(s)"
+        
+        # Messages for cooldowns
+        #  ( "[remaining-time]" = Cooldown waiting time )
+        fix-all: "&cYou still have to wait &6&o[remaining-time] &cbefore repairing everything again!"
+        fix-hand:  "&cYou still have to wait &6&o[remaining-time] &cbefore repairing that item again!"
+    
+
+    # Messages sent when an action is performed with repairs
+    repair:
+    
+        # When a player tries to repair an item that isn't repairable
+        item-not-repairable: "&cThat item isn't repairable!"
+    
+        # When an item is already full durable
+        item-already-max-dura: "&cThat item is already at full durability!"
+    
+        # When a player tries to repair all items, but no items are repairable
+        no-items-repaired: "&cCould not repair any items!"
+    
+        # When the player tries to repair items but doesn't have enough funds
+        # ("[amount-needed] -> Gets replaced with the money needed to repair)
+        # ("[cost] -> Gets replaced with the total cost of the repair)
+        no-money: "&cYou don't have enough money! You still need &6&o[amount-needed] &cmoney!"
+
+        # When the player successfully repaired an item in their hand
+        # ("[item-name]" -> Get's replaced with the name of the repaired item
+        item-repaired-hand: "&aYou have successfully repaired [item-name]!"
+
+        # When the player successfully repaired an item in their hand
+        # ("[item-amount]" -> Get's replaced with the number of repaired items
+        item-repaired-all: "&aYou have repaired [item-amount] item(s) from your inventory!"
+        
+        
+
+    # Messages sent when a command tries to be executed by a command-sender (player, console, etc..)
+    command:
+    
+        # When the player doesn't have permission to use a command
+        no-perms: "&cSorry! But you don't have permission to do that!"
+                
+        # When the player doesn't use the command correctly"
+        # ("[arg]" -> Gets replaced with what the player typed after '/fix')
+        # ("[alias]" -> This gets replaced with "mend"/"repair"/"fix" depending on what was used)
+        incorrect-args: "&6&o'/[alias] [arg]' &cisn't a valid command! Type &6&o'/[alias] help' &cfor all commands"
+                
+        # When the command-executer is the console, and not a player
+        sender-is-console: "&cOnly a player can perform that command!"   
+        

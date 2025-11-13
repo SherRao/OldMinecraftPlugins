@@ -1,0 +1,29 @@
+name: ExplodePickEnchant
+version: 1.0.11
+description: Adds an in-game enchantment that lets you mine blocks in a certain radius
+author: SherRao
+
+main: tk.sherrao.bukkit.explodepickenchant.ExplodePickEnchant
+prefix: ExplodePickEnchant 
+
+database: false
+depend: [ EnchantmentAPI, WorldGuard ]
+    
+commands:
+    explosivepickaxeenchant:
+        description: "Lets the user toggle the ExplodePickEnchant ingame"
+        aliases: [ epe, epicke, explosivepick ] 
+        permission: epe.toggle
+        permission-message: "You do not have permission to do /<command>"
+        usage: "Grrrr! Wrong! Try '/<command>' (enable/disable)"
+        
+permissions:
+    epe.*:
+        description: "Access to all commands for this plugin"
+        default: op
+        children: 
+            dbp.toggle: true
+    epe.toggle:
+        description: "Access to the toggle command"
+        default: op
+        

@@ -1,0 +1,13 @@
+name: CustomTags
+version: 1.0.10
+description: CustomTags
+author: SherRao
+
+main: tk.sherrao.bukkit.customtags.CustomTags
+prefix: CustomTags
+database: false
+
+commands:
+    customtag:
+        description: Base command for tags
+        aliases: [ customtags, tag ] 

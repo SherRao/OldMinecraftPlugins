@@ -1,0 +1,9 @@
+name: BetterSponge
+version: 1.0.0
+description: Sponge that absorbs all liquids (including lava)
+author: SherRao
+
+main: tk.sherrao.bukkit.bettersponge.BetterSponge
+prefix: BetterSponge
+
+database: false

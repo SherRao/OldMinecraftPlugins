@@ -1,0 +1,237 @@
+#################################
+#                               #
+#   CustomRanks - Config File   #
+#                               #
+#     Developed by SherRao      #
+#                               #  
+#################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '&' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+
+# Should CustomRanks be enabled?
+#  (true/false)
+enabled: true
+
+
+
+# Global configuration for item name-display's
+#  (Formatting options can be found at the start of the file)
+display:
+
+    # Spawner display name's
+    spawner:
+        blaze: "&cBlaze Spawner"
+        skeleton: "&7Skeleton Spawner"
+        iron-golem: "&8IronGolem Spawner"
+
+
+
+# The configuraton for the money-node
+moneynode:
+    name: "&cDeityNode"
+    lore:
+        - "This is a very godly" 
+        - "piece of money!"
+        - "&o(Keep  it safe!)" 
+    message-on-use: "&aYou have received 100K!"
+    sound-on-use: "ZOMBIE_WOODBREAK"
+
+
+
+# Global configuration for sounds
+#  (Sound ID's can be found at the start of the file)
+sounds:
+
+    # When a player places a spawner
+    spawner:
+        blaze: "ANVIL_USE"
+        skeleton: "ANVIL_USE"
+        iron-golem: "ANVIL_USE"
+
+
+    # Played when a player executes a command
+    command:
+    
+        # On a successful execution
+        success:
+            block: "ORB_PICKUP"
+            eat: "ORB_PICKUP"
+            jump-active: "ORB_PICKUP"
+            jump-deactive: "WITHER_SPAWN"
+            speed: "ORB_PICKUP"
+            strength: "ORB_PICKUP"
+            rank: "ORB_PICKUP"
+            rankup: "ORB_PICKUP"
+            kit: "ORB_PICKUP"
+            reset: "CAT_PURR"
+            info: "CAT_PURR"
+        
+        # On a failed execution
+        failure:
+            block: "BAT_DEATH"
+            eat: "BAT_DEATH"
+            speed: "BAT_DEATH"
+            strength: "BAT_DEATH"
+            rank: "BAT_DEATH"
+            rankup: "BAT_DEATH"
+            kit: "BAT_DEATH"
+            reset: "WITHER_SPAWN"
+            info: "WITHER_SPAWN"
+    
+
+# Configuration for each Rank & Rank-Upgrade Prefix
+#  (Formatting options can be found at the start of the file)
+#  (Make sure to include the full prefix: "[Champion]", not just "Champion"
+prefixes:
+
+    # The Tank Rank-Tree prefixes
+    tank:
+        base: "&a[Tank]"
+        champion: "&3[Champion]"
+        soldier: "&b[Soldier]"
+        hero: "&2[Hero]"
+        trooper: "&4&o[Trooper]"
+        gladiator: "&4&o&l[&c&o&lGladiator&4&o&l]"
+
+        
+    # The Wizard Rank-Tree prefixes   
+    wizard:
+        base: "&a[Wizard]"
+        mage: "&3[Mage]"
+        shaman: "&b[Shaman]"
+        warlock: "&2[Warlock]"
+        necromancer: "&4&o[Necromancer]"
+        sorcerer: "&4&o&l[&c&o&lSorcerer&4&o&l]"
+
+        
+    # The Grazer Rank-Tree prefixes
+    grazer:
+        base: "&a[Grazer]"
+        farmer: "&3[Farmer]"
+        planter: "&b[Planter]"
+        harvester: "&2[Harvester]"
+        cultivator: "&4&o[Cultivator]"
+        agriculturalist:  "&4&o&l[&c&o&Agriculturalist&4&o&l]"
+        
+
+  # When a player reaches the final rank of their ranktree
+final-rank-upgrades:
+
+    #  (Placeholder: [player] = player)
+    messages:
+        wizard: "&6&o[player] &ahas reached the final rank in the Wizard tree!"
+        tank: "&6&o[player] &ahas reached the final rank in the Tank tree!"
+        grazer: "&6&o[player] &ahas reached the final rank in the Grazer tree!"
+
+    sounds:
+        wizard: "ENDERDRAGON_DEATH"
+        tank: "ENDERDRAGON_DEATH"
+        grazer: "ENDERDRAGON_DEATH"
+        
+        
+# Global configuration for plugin-messages
+#  (Formatting options can be found at the start of the file)
+messages:
+        
+    # Messages associated with rank 
+    rank:
+    
+        # When the player executes the rank command without a rank afterwards
+        no-rank-selected: "&cYou haven't chosen a rank!"
+    
+        # When the player tries to execute a command that requires a rank
+        no-rank: "&cYou don't have a rank yet!"
+    
+        # When a player tried to select a rank, but isn't an existent rank
+        not-a-rank: "&cThat isn't a valid rank!"
+        
+        # When the player tried to execute a command that requires money they don't have
+        not-enough-money: "&cYou're too poor to upgrade yer rank!"
+        
+        # When a player tried to select a rank and they already have a rank
+        player-already-has-rank: "&cYou already have a rank selected!"
+        
+        # When the player successfully chooses a rank
+        # Placeholder = "[rank]"
+        rank-chosen: "&aYou've chosen the [rank] Rank!"
+        
+        # When the player successfully upgrades their rank
+        # Placeholder = "[rank]"
+        rank-upgraded: "&aYou've upgrades to the [rank] Rank!"
+        
+        # When the player tries to upgrade their rank from the max-rank
+        you-have-max-rank: "&aYou're already too godly!!!"
+        
+    # Messages associated with kits
+    kit:    
+        
+        # When the player receives a kit
+        kit-received: "&aYou have received the [kit] Kit!"
+        
+        # When the player wants to list all their available kits
+        available-kit-list: "&aAvailable kits: &6[kits]"
+        
+        # When the player tries to select a kit for a different rank
+        dont-have-required-rank: "&cYou don't have the correct rank for that!"
+        
+        # When the player tries to select a non-existence kit
+        invalid-kit: "&cThat kit doesn't exist!"
+        
+        # When the player does "/kit" without a kit afterwards
+        no-kit-selected: "&cYou haven't chosen a kit! Type &6&o/kits &cto see a list of your availble kits!"
+        
+        # When the player tries to execute a command with a cooldown remaining
+        #  Placeholders = "[cooldown]"
+        cooldown-still-active: "&cYou still have to wait [cooldown] before using that kit!"
+        
+        # When the player tries to get a kit that is a one-use
+        can-only-be-used-once: "&cYou can only use that kit once! Greedy bugger!"
+    
+        # When a player tries to list/use kit(s) for their rank
+        no-kits-availble-for-rank: "&6There aren't any ranks availble for your rank!"
+    
+       
+    # Messages associated with effects   
+    effect:
+       
+        # When the player receives an effect
+        effect-received: "&aYou have received the effect!"
+       
+        # When the player tries to receive an effect
+        dont-have-required-rank: "&cYou don't have the correct rank for that effect!"
+                        
+        # When the player tries to execute a command with a cooldown remaining
+        #  Placeholders = "[cooldown]"
+        cooldown-still-active: "&cYou still have to wait [cooldown] before applying that effect!"
+        
+        # When the player toggles the jump effect
+        jump-active: "&aJump-effect activated!"
+        jump-deactive: "&6Jump-effect deactivated"
+        
+    # Messages sent when a command tries to be executed by a command-sender (player, console, etc..)
+    command:
+    
+        # When the player hasn't used the command properly
+        wrong-command-usage: "&cSorry, but you haven't used the command properly! Try: &6&o/help"
+    
+        # When the player doesn't have permission to use the command
+        no-perms: "&cSorry! But you don't have permission!"
+        
+        # When the player types a command without any arguments
+        no-args: "&cYou haven't specified any arguments!"
+        
+        # When the plugin has successfully been reset
+        reset: "&aCustomRanks has been reset successfully!"
+        
+        # When the command-executer is the console, and not a player
+        sender-is-console: "&cOnly a player can perform that command!"
+        
+        
+        

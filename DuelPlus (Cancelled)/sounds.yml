@@ -1,0 +1,28 @@
+help-menu: "EXPLODE"
+
+requests:
+    sent: "ANVIL_USE"
+    recieved: "ANVIL_USE"
+    invalid-request: "ANVIL_BREAK"
+    map-unavailable: "EXPLODE"
+  
+    accepted: 
+        to-dueler: "NOTE_PLING"
+        to-duelee: "NOTE_PLING"
+    
+    
+    denied:
+        to-dueler: "PISTON_EXTEND" 
+        to-duelee: "PISTON_EXTEND"
+ 
+    timeout:
+        to-dueler: "PISTON_RETRACT"
+        to-duelee: "PISTON_RETRACT"
+     
+    sender-already-has-request: "ANVIL_BREAK"
+    target-already-has-request: "ANVIL_BREAK"
+    
+actions:
+    not-allowed: "ANVIL_BREAK"
+  
+  

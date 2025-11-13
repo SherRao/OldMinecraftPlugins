@@ -1,0 +1,181 @@
+###############################
+#                             #
+#   LoreBooks - Config File   #
+#                             #
+#     Developed by SherRao    #
+#                             #  
+###############################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+#
+# [String/Color Codes]
+# Color codes (the '&' symbol) can be used for formatting in strings
+# You can find a list of all color codes here: http://wiki.ess3.net/mc/
+# 
+#
+# [Sound ID's] 
+# Sound ID's can be used where necessary 
+# You can find Sound ID's for each Minecraft version here:
+#
+# (1.7/1.8) https://jd.bukkit.org/org/bukkit/Sound.html 
+# (1.9) https://web.archive.org/web/20150919025029/https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# (Latest) https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+#
+#
+# [Block/Item ID's]
+# Sound/Block ID's can be used where necessary
+# You can find Block/Sound ID's for each item/block here: https://jd.bukkit.org/org/bukkit/Material.html
+#
+
+# Should the plugin be enabled?
+#  Acceptable = [true|false]
+enabled: true
+
+# Should the plugin log all messages or just error messages to the console?
+#  Acceptable = [true|false]
+verbose: true
+
+##############################################
+# Global configuration for the lorebooks gui #
+##############################################
+lorebooks-gui:
+    
+        # The title of the GUI
+        #  Acceptable = [String/Color ID's]
+        title: "&bLorebooks"
+        
+        # The amount of slots per GUI page
+        # ****NOTE**** THIS MUST BE A WHOLE NUMBER DIVISABLE BY 9 AND CAN'T BE BIGGER THAN 54
+        slots: 27
+        
+        # The item to represent no books
+        #  Acceptable = [Block/ItemID's]
+        no-books-item: "WOOL"
+        
+        # The durability of the item, can be used to change colors of wool/glass/etc...
+        #  Acceptable = [See: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html]
+        no-books-item-color: "RED"
+        
+        # The name that should appear on the item
+        #  Acceptable = [String/Color ID's]
+        no-books-item-name: "&cYou haven't unlocked any books!"
+        
+        # The lore that should appear on the item
+        #  Acceptable = [String/Color ID's]
+        no-books-item-lore: 
+            - "&cYou can collect books around the map, try exploring!"
+            - "&cGood luck soldier!"
+
+        # The slot position of the no-books item
+        # **NOTE**: Must be non-zero, non-negative, and below the "slots" property
+        no-books-item-slot-position: 14
+        
+
+##########################################
+# Global configuration for the help menu #
+##########################################
+help-menu:
+
+    sound: "ENTITY_ARROW_HIT_PLAYER"
+    text: 
+        - "&b=-=-{ &cLoreBooks - Developed by SherRao &b}-=-="
+        - "&6&o/[cmd] help &a-> Displays this menu"
+        - "&6&o/[cmd] create <name> &a-> Attempts to create a lorebook inhand"
+        - "&6&o/[cmd] redeem <player> <name> &a-> Attempts to redeem the requested lorebook for the specified player"
+        - "&6&o/lore &a-> Displays all unlocked lorebooks"
+
+
+
+##########################################
+# Global configuration for plugin-sounds #
+##########################################
+#
+#  Acceptable = [Sound ID's]
+sounds:
+
+    # When somebody tries to perform a command without permission
+    no-perms: "BLOCK_ANVIL_BREAK"
+    
+    # When somebody uses '/lore' improperly
+    wrong-cmd-usage-lore: "BLOCK_ANVIL_BREAK"
+    
+    # When somebody uses '/lorebook' improperly
+    wrong-cmd-usage-lorebooK: "BLOCK_ANVIL_BREAK"
+    
+    # When an invalid player is chosen as an argument
+    invalid-player: "BLOCK_ANVIL_BREAK"
+    
+    # When an invalid number is specified as an argument
+    invalid-number: "BLOCK_ANVIL_BREAK"
+    
+    books:
+
+        # When a player tries to create an already-existent book
+        already-a-book: "BLOCK_ANVIL_BREAK"
+    
+        # When a player creates and successfully saves a new lorebook
+        saved-successfully: "BLOCK_ANVIL_USE"
+    
+        # When a player tries to create a book but doesn't use a written book
+        invalid-book-creation: "BLOCK_ANVIL_BREAK"
+    
+        # When somebody tries to redeem a book for a player that isn't real
+        non-existent: "ENTITY_BAT_DEATH"
+    
+        # When a player unlocks a book 
+        unlocked-successfully: "ENTITY_ARROW_HIT_PLAYER"
+        
+        # When somebody unlocks a book for a player
+        unlocked-successfully-for: "ENTITY_ARROW_HIT_PLAYER"
+
+
+
+############################################
+# Global configuration for plugin-messages #
+############################################
+#
+#  Acceptable = [String/Color Codes]
+messages:
+
+    # When somebody tries to perform a command without permission
+    no-perms: "&cSorry! You don't have permission to do that!"
+    
+    # When somebody uses '/lorebooks' improperly
+    wrong-cmd-usage-lorebook: "&cWrong! Type &6&o'/[cmd] help' &cfor help on this command!"   
+    
+    # When somebody uses '/lore' improperly
+    wrong-cmd-usage-lore: "&cWrong! Use &6&o'/lore <page number>' &cto see a specific page!"   
+    
+    # When a non-player tries to perform a player-only command
+    you-arent-a-player: "&cSorry! Only a player can perform that command!"
+    
+    # When an invalid player is chosen as an argument
+    invalid-player: "&cHey! &6&o[input] &cisn't a valid player name!"
+    
+    # When an invalid number is specified as an argument
+    invalid-number: "&cHey! &6&o[input] &cisn't a valid page number!"
+    
+    books:
+        
+        # When a player tries to create an already-existent book
+        already-a-book: "&cHey! That book already exists!"
+    
+        # When a player creates and successfully saves a new lorebook
+        saved-successfully: "&aYou have successfully created a new LoreBook &6&o'[name]'&a!"
+    
+        # When a player tries to create a book but doesn't use a written book
+        invalid-book-creation: "&cHey! That item is not a book!"
+    
+        # When somebody tries to redeem a book for a player that isn't real
+        non-existent: "&cHey! &6&o[input] &cisn't a valid book name!"
+    
+        # When a player unlocks a book 
+        unlocked-successfully: "&aYou have acquired the &6&o[name] &abook! Use &6&o'/lore' &ato access it!"
+        
+        # When somebody unlocks a book for a player
+        unlocked-successfully-for: "&aYou have unlocked the &6&o[name] &abook for &6&o[player]"
+    
+    

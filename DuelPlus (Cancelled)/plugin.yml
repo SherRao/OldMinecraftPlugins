@@ -1,0 +1,16 @@
+name: DuelPlus
+version: 1.2_MC-1.8.8
+description: DuelPlus
+author: SherRao
+
+main: tk.sherrao.bukkit.duelplus.DuelPlus
+prefix: DuelPlus
+database: false
+depend: [ WorldEdit, WorldGuard ]
+
+commands:
+    duel:
+        description: Base command for duels
+        aliases: [ fight, battle ] 
+        
+        

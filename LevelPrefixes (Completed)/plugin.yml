@@ -1,0 +1,16 @@
+name: LevelPrefixes
+version: 1.2_MC-1.8.8
+description: LevelPrefixes
+author: SherRao
+
+main: tk.sherrao.bukkit.lvlpref.LevelPrefixes
+prefix: LevelPrefixes
+database: false
+depend: [ MVdWPlaceholderAPI, Vault ]
+
+commands:
+    prefix:
+        description: Ability to set your prefixs
+        aliases: [ pref, prefixes ] 
+        
+        

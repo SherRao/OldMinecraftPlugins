@@ -1,0 +1,8 @@
+name: StartupWhitelist
+version: 1.1_MC-1.8.8
+description: StartupWhitelist
+author: SherRao
+
+main: tk.sherrao.bukkit.startwl.StartupWhitelist
+prefix: StartupWhitelist
+database: false

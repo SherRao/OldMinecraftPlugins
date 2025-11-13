@@ -1,0 +1,8 @@
+name: BlockPlacementLimiter
+version: 21.69_MC-1.8.8
+description: BlockPlacementLimiter
+author: SherRao
+
+main: tk.sherrao.bukkit.bpl.BlockPlacementLimiter
+prefix: BlockPlacementLimiter
+database: false    

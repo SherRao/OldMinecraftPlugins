@@ -1,0 +1,14 @@
+name: AutoSellGui
+version: 1.1_MC-1.8.8
+description: AutoSellGui
+author: SherRao
+
+main: tk.sherrao.bukkit.asc.AutoSellGui
+prefix: AutoSellGui
+database: false
+depend: [ AutoSell ]
+
+commands:
+    autosellgui:
+        description: Opens the AutoSell GUI
+        aliases: [ asg ]

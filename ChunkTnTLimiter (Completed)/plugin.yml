@@ -1,0 +1,11 @@
+name: ChunkTNTLimiter
+version: 1.4.7_MC-1.8.8
+description: ChunkTnTLimiter
+author: SherRao
+
+main: tk.sherrao.bukkit.ctl.ChunkTNTLimiter
+prefix: ChunkTNTLimiter
+database: false
+
+        
+        

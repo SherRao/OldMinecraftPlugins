@@ -1,0 +1,96 @@
+################################
+#                              #
+#   CustomTags - Config File   #
+#                              #
+#     Developed by SherRao     #
+#                              #  
+################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '&' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+#
+
+# Should CustomTags be enabled?
+#  (true/false)
+enabled: true
+
+
+chat-format: "&f[prefix] &f[tag] &f[display-name] &f[suffix]: &f[message]"
+
+
+# The max length of a tag
+# (Whole integer value)
+character-limit: 12
+
+
+# The help menu that gets displayed ( via '/tag help' )
+#  ( "[alias]" -> The alias used for the command )
+help-menu:
+    - "&c--{ &4CustomTags - Developed by SherRao &c}--"
+    - "&6&o'/[alias] set <tag>' &b- Sets your current tag"
+    - "&6&o'/[alias] on' &b- Toggles your tag on"
+    - "&6&o'/[alias] off' &b- Toggles your tag off"
+    - "&6&o'/[alias] help' &b- Displays this help menu"
+    - ""
+    
+    
+# Global configuration for plugin-sounds
+sounds:
+    
+    # Sounds related to command-triggers
+    command:
+
+        # When a command executed successfully
+        success:
+            set: "ANVIL_USE"
+            on: "ANVIL_USE"
+            off: "ANVIL_USE"
+            help: "ANVIL_USE"
+    
+        # When a command doesn't execute due to failure
+        failure:
+            set: "ANVIL_BREAK"
+            on: "ANVIL_BREAK"
+            off: "ANVIL_BREAK"
+            help: "ANVIL_BREAK"
+    
+    
+# Global configuration for plugin-messages
+messages:
+
+    # Messages sent when a command tries to be executed by a command-sender (player, console, etc..)
+    command:
+    
+        # When the player doesn't use the tag command right
+        #  ( "[alias]" -> The alias used for the command )
+        incorrect-command-usage: "&cWrong! Use '/[alias] help'"
+    
+        # When the player doesn't have permission to use the command
+        no-perms: "&cSorry! But you don't have permission to do that!"
+        
+        # When the command-executer is the console, and not a player
+        sender-is-console: "&cOnly a player can perform that command!"
+        
+        # When a player types '/tag set' without a tag 
+        no-tag-selected: "&cYou haven't specified a tag!"
+        
+        # When the player tries to set a tag longer than the limit
+        tag-longer-than-limit: "&cYour tag can't be longer than 12 characters!"
+        
+        # When the player tries to toggle the tag on and it's already on
+        tag-already-on: "&cYou're tag is already on!"
+        
+        # When the player tries to toggle the tag off and it's already off
+        tag-already-off: "&cYou're tag is already off!"
+
+        tag-set: "You've successfully changed your tag!"
+
+        tag-on: "You've successfully turned your tag on!"
+        
+        tag-off: "You've successfully turned your tag off!"
+        

@@ -1,0 +1,15 @@
+name: StaffEval
+version: 1.1_MC-1.8.8
+description: StaffEval
+author: SherRao
+
+main: tk.sherrao.bukkit.staffeval.StaffEval
+prefix: StaffEval
+database: false
+
+commands:
+    evaluation:
+        description: Interact with Evaluations
+        aliases: [ evaluations, eval ] 
+        
+        

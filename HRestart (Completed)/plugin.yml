@@ -1,0 +1,15 @@
+name: HRestart
+version: 1.0.2
+description: HRestart
+author: SherRao
+
+main: tk.sherrao.bukkit.hrestart.HRestart
+prefix: HRestart
+database: false
+
+commands:
+    hrestart:
+        description: This is an example commands
+        aliases: [ hres, hr, hrs, hrst ] 
+        
+        

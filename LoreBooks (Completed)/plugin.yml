@@ -1,0 +1,17 @@
+name: LoreBooks
+version: 1.1_MC-1.11.2
+description: LoreBooks
+author: SherRao
+
+main: tk.sherrao.bukkit.lorebooks.LoreBooks
+prefix: LoreBooks
+database: false
+
+commands:
+    lore:
+        description: Ability to check your collected lorebooks
+        aliases: [ lr ] 
+       
+    lorebook:
+        description: Ability to control lorebooks
+        aliases: [ lorebooks ] 

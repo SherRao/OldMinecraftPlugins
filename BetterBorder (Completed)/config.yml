@@ -1,0 +1,186 @@
+###########################################
+#                                         #
+#   Default_Bukkit_Plugin - Config File   #
+#                                         #
+#          Developed by SherRao           #
+#                                         #  
+###########################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+#
+# [String/Color Codes]
+# Color codes (the '&' symbol) can be used for formatting in strings
+# You can find a list of all color codes here: http://wiki.ess3.net/mc/
+# 
+#
+# [Sound ID's] 
+# Sound ID's can be used where necessary 
+# You can find Sound ID's for each Minecraft version here:
+#
+# (1.7/1.8) https://jd.bukkit.org/org/bukkit/Sound.html 
+# (1.9) https://web.archive.org/web/20150919025029/https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# (Latest) https://hub.spigotmc.org/javadocs/spigot#
+#
+#
+# [Block/Item ID's]
+# Sound/Block ID's can be used where necessary
+# You can find Block/Sound ID's for each item/block here: https://jd.bukkit.org/org/bukkit/Material.html
+#
+
+# Should Default_Bukkit_Plugin be enabled?
+#  Acceptable = [true|false]
+enabled: true
+
+# Should the plugin log all messages or just error messages to the console?
+#  Acceptable = [true|false]
+verbose: true
+
+# The '/border help'
+help-menu: 
+    - "&4-----{ &bBetterBorder <> Developed By SherRao &4}-----"
+    - "&6&o'/[command] help' &a>> Display this help menu"
+    - "&6&o'/[command] center' &a>> Sets the center of the border"
+    - "&6&o'/[command] damage <damage>' &a>> Sets the damage the border should do outside"
+    - "&6&o'/[command] size <blocks>' &a>> Sets the size of the border"
+    - ""
+
+
+##########################################
+# Global configuration for plugin-sounds #
+##########################################
+#
+#  Acceptable = [Sound ID's]
+sounds:
+    
+    # When the player doesn't have permission to use the command
+    no-perms: "BAT_DEATH"
+        
+    # When the player doesn't use a command properly
+    wrong-command-usage: "ANVIL_BREAK"
+    
+    # When a player tries to teleport outside the world border
+    not-allowed-epearl: "COW_IDLE"
+    
+    # The '/border help' command
+    help-menu: "ANVIL_USE"
+    
+    
+    # The '/border size' command
+    set_size:
+            
+        # When no argument is specified
+        no-args-specified: "BLAZE_DEATH"
+            
+        # When an argument that's suppose to be a number isn't
+        not-a-number: "BLAZE_DEATH"
+            
+        # When the border size specified is already in effect   
+        size-unchanged: "PIG_IDLE"
+            
+        # When the border size has been changed    
+        size-changed: "ANVIL_USE"
+        
+    
+    # The '/border center' command
+    set_center:
+        
+        # When no argument is specified
+        no-args-specified: "BLAZE_DEATH"
+        
+        # When an argument that are suppose to be coordinates aren't
+        invalid-coords: "BLAZE_DEATH"
+        
+        # When the border center specified is already in effect   
+        center-unchanged: "PIG_IDLE"
+        
+        # When the border center has been changed    
+        center-changed: "ANVIL_USE"
+        
+    
+    # The '/border damage' command       
+    set_damage:
+        
+        # When no argument is specified
+        no-args-specified: "BLAZE_DEATH"
+        
+        # When an argument that's suppose to be a number isn't
+        not-a-number: "BLAZE_DEATH"
+          
+        # When the border damage specified is already in effect   
+        dmg-unchanged: "PIG_IDLE"
+        
+        # When the border damage has been changed    
+        dmg-changed: "ANVIL_USE"
+                
+                
+
+############################################
+# Global configuration for plugin-messages #
+############################################
+#
+#  Acceptable = [String/Color Codes]
+messages:
+    
+    # When the player doesn't have permission to use the command
+    no-perms: "&cSorry! But you don't have permission to do that!"
+        
+    # When the executor of a command is the console
+    sender-is-console: "&cOnly a player can perform that command!"
+        
+    # When the player doesn't use a command properly
+    wrong-command-usage: "&cWrong! Type &6&o'/[command] help' &cfor a list of commands!"
+    
+    # When a player tries to teleport outside the world border
+    not-allowed-epearl: "&cYou aren't allowed to teleport outside the world border!"
+    
+    # The '/border size' command
+    set_size:
+            
+        # When no argument is specified
+        no-args-specified: "&cYou haven't specified an argument! Try &6&o''/[command] help'"
+            
+        # When an argument that's suppose to be a number isn't
+        not-a-number: "&6&o[input] &cisn't a valid number! Try &6&o'/[command] help'"
+            
+        # When the border size specified is already in effect   
+        size-unchanged: "&bThe border size is already &6&o[size]!"
+            
+        # When the border size has been changed    
+        size-changed: "&aThe border size has been changed from &6&o[old-size] &ato &6&o[new-size] &asuccessfully!"
+        
+    
+    # The '/border center' command
+    set_center:
+        
+        # When no argument is specified
+        no-args-specified: "&cYou haven't specified an argument! Try &6&o''/[command] help'"
+        
+        # When an argument that are suppose to be coordinates aren't
+        invalid-coords: "&6&o[input] &caren't vaid coordinates! Try &6&o'/[command] help'"
+        
+        # When the border center specified is already in effect   
+        center-unchanged: "&bThe border center is already &6&o[center]!"
+        
+        # When the border center has been changed    
+        center-changed: "&aThe border center has been changed from &6&o[old-center] &ato &6&o[new-center] &asuccessfully!"
+        
+    
+    # The '/border damage' command       
+    set_damage:
+        
+        # When no argument is specified
+        no-args-specified: "&cYou haven't specified an argument! Try &6&o''/[command] help'"
+        
+        # When an argument that's suppose to be a number isn't
+        not-a-number: "&6&o[input] &cisn't a valid number! Try &6&o'/[command] help'"
+          
+        # When the border damage specified is already in effect   
+        dmg-unchanged: "&bThe border damage is already &6&o[dmg]!"
+        
+        # When the border damage has been changed    
+        dmg-changed: "&aThe border damage has been changed from &6&o[old-dmg] &ato &6&o[new-dmg] &asuccessfully!"
+                
+                

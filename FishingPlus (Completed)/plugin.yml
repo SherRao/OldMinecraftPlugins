@@ -1,0 +1,17 @@
+name: FishingPlus
+version: 1.5.7_MC-1.12.2
+description: FishingPlus
+author: SherRao
+
+main: tk.sherrao.bukkit.fishingplus.FishingPlus
+prefix: FishingPlus
+database: false
+
+depend: [WorldEdit, WorldGuard]
+
+commands:
+    fishingplus:
+        description: '/fishingplus <region> <region-name> OR /fishingplus item <region-name> <reward-name> <reward-chance>'
+        aliases: [ fp, fish, fishplus ] 
+        
+        

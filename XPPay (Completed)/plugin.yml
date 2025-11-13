@@ -1,0 +1,13 @@
+name: XpPay
+version: 1.1_MC-1.8.8
+description: XpPay
+author: SherRao
+
+main: tk.sherrao.bukkit.xppay.XpPay
+prefix: XpPay
+database: false
+
+commands:
+    xppay:
+        description: Pay other people with XP
+        aliases: [] 

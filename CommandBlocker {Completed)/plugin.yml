@@ -1,0 +1,32 @@
+name: CommandBlocker
+version: 1.3.2
+description: Blocks commands, tab-completes, and aliases
+author: SherRao
+authors: [ ]
+
+main: tk.sherrao.bukkit.cmdblock.CommandBlocker
+prefix: CommandBlocker
+
+database: false
+depend: [ ]
+softdepend: [ ]
+loadBefore: [ ]
+
+commands:
+    cmdblock:
+        description: This is an example commands
+        aliases: [ ex, eg, ep, ie, test ] 
+        permission: dbp.test
+        permission-message: You do not have permission to do /<permission>
+        usage: "Grrr! Wrong command! Maybe you meant /<command> PlayerName?"
+        
+permissions:
+    dbp.*:
+        description: Access to all commands for this plugin
+        default: op
+        children: 
+            dbp.test: true
+    dbp.test:
+        description: This is an example permission for the example command
+        default: true
+        

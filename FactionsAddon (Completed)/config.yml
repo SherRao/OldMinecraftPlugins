@@ -1,0 +1,138 @@
+###################################
+#                                 #
+#   FactionsAddon - Config File   #
+#                                 #
+#      Developed by SherRao       #
+#                                 #  
+###################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '&' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+
+# Should FactionsAddon be enabled?
+#  (true/false)
+enabled: true
+
+# Global configuration for chat
+chat:
+
+    # The format of the chat 
+    # Placeholders can be found in the placeholders.yml file  
+    chat-format: "[faction-position][faction-name] [displayname] &c>> &f[message]"
+
+    # The tooltips of player names
+    # Placeholders can be found in the placeholders.yml file
+    tooltips:
+        truce:
+            - "[faction-name] &6&o(Truced Faction)"
+            - "&cPower: &6[faction-power] / [faction-max-power]"
+            - "&cPlayers: &6[faction-player-size]"
+            - ""
+            - "[displayname] &6&0(Truced Player)"
+            - "&cBalance: &6[balance]"
+            - "&cPower: &6[power] / [max-power]"
+            - "&cHealth: &6[health]"
+        
+        ally: 
+            - "[faction-name] &6&o(Allied Faction)"
+            - "&cPower: &6[faction-power] / [faction-max-power]"
+            - "&cPlayers: &6[faction-player-size]"
+            - ""
+            - "[displayname] &6&0(Allied Player)"
+            - "&cBalance: &6[balance]"
+            - "&cPower: &6[power] / [max-power]"
+            - "&cHealth: &6[health]"
+        
+        neutral:
+            - "[faction-name]"
+            - "&cPower: &6[faction-power] / [faction-max-power]"
+            - "&cPlayers: &6[faction-player-size]"
+            - ""
+            - "[displayname]"
+            - "&cBalance: &6[balance]"
+            - "&cPower: &6[power] / [max-power]"
+            - "&cHealth: &6[health]"
+        
+        enemy:
+            - "[faction-name] &4&o(Enemied Faction)"
+            - "&cPower: &6[faction-power] / [faction-max-power]"
+            - "&cPlayers: &6[faction-player-size]"
+            - ""
+            - "[displayname] &6&0(Enemied Player)"
+            - "&cBalance: &6[balance]"
+            - "&cPower: &6[power] / [max-power]"
+            - "&cHealth: &6[health]"
+            
+        faction:
+            - "[displayname] &c&o(Faction Member)"
+            - "&cBalance: &6[balance]"
+            - "&cPower: &6[power] / [max-power]"
+            - "&cHealth: &6[health]"
+   
+    # What appears to the player when they execute the '/f who' command
+    # Placeholders can be found in the placeholders.yml file
+    fwho:
+        
+        # The list of information that appears on '/f show <player/faction>'
+        # Placeholders can be found in the placeholders.yml file      
+        menu:
+            - "&a-----------{ &bFaction [faction-name] &a}-----------"
+            - "&cDescription: &a[faction-description]"
+            - "&cMOTD: &a[faction-motd]"
+            - "&cLeader: &a[faction-leader]"
+            - "&cPower: &a[faction-land]/[faction-power]/[faction-max-power]"
+            - ""
+            - "&cOnline Players:&a[faction-online-players]"
+            - "&cOffline Players:&a[faction-offline-players]"
+            - "&cAllies:&a[faction-allies]"
+            - "&cEnemies:&a[faction-enemies]"
+            - "&cTrusted:&a[faction-truced]"
+    
+        # When an entry (e.g: "[faction-allies]") is empty, this is what it gets replaced with
+        empty-property: "&7&onone"
+    
+        # Tooltip that appears on members' names in the '/f show' menu
+        # Placeholders can be found in the placeholders.yml file
+        tooltips:
+        
+            # Tooltips that appear over faction-names in the menu
+            factions: 
+                truce:
+                    - "&b[faction-name] &o(Truced Faction)"
+                    - "&cDescription: &a[faction-description]"
+                    - "&cPower: &a[faction-land] / [faction-power] / [faction-max-power]"
+                    - "&cPlayers: &a[faction-players] &o[[faction-player-count]]"
+        
+                ally: 
+                    - "&a[faction-name] &o(Allied Faction)"
+                    - "&cDescription: &a[faction-description]"
+                    - "&cPower: &a[faction-land] / [faction-power] / [faction-max-power]"
+                    - "&cPlayers: &a[faction-players] &o[[faction-player-count]]"
+        
+                enemy:
+                    - "&4[faction-name] &o(Enemied Faction)"
+                    - "&cDescription: &a[faction-description]"
+                    - "&cPower: &a[faction-land] / [faction-power] / [faction-max-power]"
+                    - "&cPlayers: &a[faction-players] &o[[faction-player-count]]"
+                    
+            # Tooltips that appear over playernames in the menu
+            players: 
+                online:                    
+                    - "[displayname] &a&o(Online)"
+                    - "&cBalance: &a[balance]"
+                    - "&cPower: &a[power] / [max-power]"
+                    - "&cHealth: &a[health]"
+                    - "&cXP: &a[xp]"
+        
+                offline: 
+                    - "[displayname] &7&o(Offline)"
+                    - "&cPower: &a[power] / [max-power]"
+                    - "&cPower: &a[power] / [max-power]"
+                    - "&cLast Played: &a[last-played]"
+        

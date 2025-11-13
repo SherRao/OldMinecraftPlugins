@@ -1,0 +1,16 @@
+name: MiningLeaderboard
+version: 1.0_MC-1.8.8
+description: MiningLeaderboard
+author: SherRao
+
+main: tk.sherrao.bukkit.miningleaderboard.MiningLeaderboard
+prefix: MiningLeaderboard
+database: false
+depend: [ "EZBlocks" ]
+
+
+commands:
+    miningleaderboard:
+        description: Display the mining leaderboard
+        aliases: [ blocktop, blockstop, miningtop, leaderboardtop, mininglead, blockstop ]
+        

@@ -1,0 +1,8 @@
+name: HarvestHoe
+version: 1.1_MC-1.7.10
+description: HarvestHoe
+author: SherRao
+
+main: tk.sherrao.bukkit.harvesthoe.HarvestHoe
+prefix: HarvestHoe
+database: false

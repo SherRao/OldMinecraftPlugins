@@ -1,0 +1,222 @@
+###############################
+#                             #
+#   StaffEval - Config File   #
+#                             #
+#     Developed by SherRao    #
+#                             #  
+###############################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+#
+# [String/Color Codes]
+# Color codes (the '&' symbol) can be used for formatting in strings
+# You can find a list of all color codes here: http://wiki.ess3.net/mc/
+# 
+#
+# [Sound ID's] 
+# Sound ID's can be used where necessary 
+# You can find Sound ID's for each Minecraft version here:
+#
+# (1.7/1.8) https://jd.bukkit.org/org/bukkit/Sound.html 
+# (1.9) https://web.archive.org/web/20150919025029/https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# (Latest) https://hub.spigotmc.org/javadocs/spigot#
+#
+#
+# [Block/Item ID's]
+# Sound/Block ID's can be used where necessary
+# You can find Block/Sound ID's for each item/block here: https://jd.bukkit.org/org/bukkit/Material.html
+#
+
+# Should the plugin be enabled?
+#  Acceptable = [true|false]
+enabled: true
+
+
+# Should the plugin log all messages or just error messages to the console?
+#  Acceptable = [true|false]
+verbose: true
+
+
+##########################################
+# Global configuration for the help menu #
+##########################################
+help-menu: 
+
+    # The text to display
+    #  Acceptable = [String/Color ID's]
+    text:
+        - "&c------{ &6StaffEval - Developed by SherRao &c}------"
+        - ""
+        - "&6&o/[cmd] help &b-> Displays this menu" 
+        - "&6&o/[cmd] reset &b-> Resets all information" 
+        - "&6&o/[cmd] response <helpful/nonhelpful> <player> &b-> Respond to an evaluation request" 
+        - "&6&o/[cmd] send <player> &b-> Send an evaluation request to a player" 
+
+    # The sound to play
+    #  Acceptable = [Sound ID's]
+    sound: "ANVIL_USE"
+
+
+
+##########################################
+# Global configuration for plugin-sounds #
+##########################################
+#
+#  Acceptable = [Sound ID's]
+sounds:
+
+    # When a player doesn't have permission to perform a command
+    no-perms: "BAT_DEATH"
+
+
+    # When a player doesn't perform a command correctly 
+    wrong-cmd-usage: "BAT_DEATH"
+
+
+    # When a non-player tries to execute a command
+    cmd-executor-not-player: "BAT_DEATH"
+
+
+    # When an invalid player is used as an argument
+    invalid-player-selected: "BAT_DEATH"
+
+
+    # When a command requires a number, but the player supplies an invalid input
+    not-a-number: "BAT_DEATH" 
+
+
+    # When a player tries to reset all data
+    reset:
+        
+        # On a successful reset
+        successful: "ANVIL_USE"
+        
+        # On a failed reset
+        failure: "BAT_DEATH"
+
+
+    # Evaluation request messages
+    request:
+    
+        # When a player tries to send themselves a request
+        self-send: "BAT_DEATH"
+    
+        # When a player tries to send an evaluation request while they've already sent one
+        already-sent: "BAT_DEATH"
+    
+        # When a player sends an evaluation request
+        sent: "ANVIL_USE"
+        
+        # When a player receives an evaluation request
+        received: "BAT_DEATH"
+        
+        
+    # Evaluation request response messages
+    response:
+
+        # When a player doesn't choose 'helpful' or 'non-helpful'
+        invalid-response: "BAT_DEATH"
+
+        # When a player tries to response to a request but the request doesn't exist
+        non-existent-request: "BAT_DEATH"
+    
+        # Messages sent to the evaluator if they vote...
+        evaluator:
+            helpful: "ANVIL_USE"
+            non-helpful: "ANVIL_BREAK"
+
+        # Messages sent to the evaluee if the evaluator votes...
+        evaluee:
+            helpful: "ANVIL_USE"
+            non-helpful: "ANVIL_BREAK"
+        
+
+
+############################################
+# Global configuration for plugin-messages #
+############################################
+#
+#  Acceptable = [String/Color Codes]
+messages:
+
+    # When a player doesn't have permission to perform a command
+    no-perms: "&cHey! You don't have permission for that!"
+
+
+    # When a player doesn't perform a command correctly 
+    wrong-cmd-usage: "&cHey! That's wrong! Type &6&o'/[cmd] help' &cfor help!"
+
+
+    # When a non-player tries to execute a command
+    cmd-executor-not-player: "&cSorry! But only a player can perform that command!"
+
+
+    # When an invalid player is used as an argument
+    invalid-player-selected: "&cThat isn't a valid player!"
+
+
+    # When a command requires a number, but the player supplies an invalid input
+    not-a-number: "&cHey! That's isn't a valid number!"    
+
+
+    # When a player tries to reset all data
+    reset:
+        
+        # On a successful reset
+        successful: "&aYou have successfully reset all data for Evaluations!"
+        
+        # On a failed reset
+        failure: "&cSomething went wrong! See the console..."
+
+
+    # Evaluation request messages
+    request:
+    
+        # When a player tries to send themselves a request
+        self-send: "&cYou can't send a request to yourself!"
+    
+        # When a player tries to send an evaluation request while they've already sent one
+        already-sent: "&cYou've already sent an evaluation request to that player!"
+    
+        # When a player sends an evaluation request
+        sent: "&aYou have sent an evaluation-request to &6&o[player]!"
+        
+        # When a player receives an evaluation request
+        received: "&6&o[player] &awants to know if they've been helpful or not!"
+        
+        
+    # Text that is sent to the evaluator to click
+    request-clickable: 
+        
+        # The helpful text and the tooltip (hover) text
+        helpful-text: "&a[HELPFUL]"
+        helpful-hover: "&6&o/eval response helpful [player]"
+        
+        # The non-helpful text and the tooltip (hover) text
+        non-helpful-text: "&c[NOT HELPFUL]"
+        non-helpful-hover: "&6&o/eval response nonhelpful [player]"                
+    
+        
+    # Evaluation request response messages
+    response:
+
+        # When a player doesn't choose 'helpful' or 'non-helpful'
+        invalid-response: "&cThat isn't a valid response! Please choose &6&o'helpful' &cor &6&o'nonhelpful'"
+
+        # When a player tries to response to a request but the request doesn't exist
+        non-existent-request: "&cYou don't have an evaluation request from that person!"
+    
+        # Messages sent to the evaluator if they vote...
+        evaluator:
+            helpful: "&aYou have voted &6&o[player] &aas being &fhelpful! &aThanks for your input! :D"
+            non-helpful: "&aYou have voted &6&o[player] &aas being &cnot-helpful! &aThanks for your input! :D"
+
+        # Messages sent to the evaluee if the evaluator votes...
+        evaluee:
+            helpful: "&6&o[player] &ahas said that you are helpful! :D"
+            non-helpful: "&6&o[player] &chas said that you aren't helpful! :/"
+        
+        

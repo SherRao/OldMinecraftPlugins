@@ -1,0 +1,10 @@
+Placeholders that can be used for the /baltop command text:
+
+ "[entries-per-page]" -> The config defined value of how many entries should be shown per page
+ "[total-entries] -> Amount of players that have ever joined
+ "[entries]" -> Replaced the amount of entries specified in the config
+
+Placeholders that can be used to format a single entry:
+ "[money]" -> Player's balance
+ "[display-name] -> Player's name as can be seen by others (includes prefixes, nicknames, and suffixes)
+ "[username]" -> Player's username

@@ -1,0 +1,71 @@
+
+option-menu-gui-title: "Dueling [player] - Options"
+help-menu:
+    - "&8<---{ &cDuelPlus - Developed by SherRao &8}--->"
+    - ""
+    - "&6&o/[command] player <player> -> &8Requst to duel a player"
+    - "&6&o/[command] team <team-owner> -> &8Request to duel a team, requires a team"
+    - "&6&o/[command] faction <faction> -> &8Request to duel all online player's of the selected faction"
+    - ""
+    - "&6&o/team <player> -> &8Create a team with the selected player"
+    - ""
+    - "&6&o/[command] help -> &8Display this menu"
+    - "&6&o/[command] reload -> &8Reload plugin and re-initialize all arena's"
+
+
+general:
+        # When the player doesn't have permission to use the command
+        no-perms: "&cSorry! But you don't have permission to do that!"
+        
+        # When the executor of a command is the console
+        sender-is-console: "&cOnly a player can perform that command!"
+        
+        # When the player doesn't use a command properly
+        wrong-command-usage: "&cWrong! Type &6&o'/[command] help' &cfor a list of commands!"
+
+
+requests:
+    sent: "&aYou've sent a duel request to &6&o[player]!"
+    recieved: "&6&o[player] &awants to duel you, use &6&o/duel accept/deny [player]!"
+
+  
+    error:
+        invalid-request: "&6&o[player] &cisn't a valid player!"
+        map-unavailable: "&cNo maps are currently available, sorry!"  
+        no-player-specified: "&cYou haven't specified a player! Use &6&o'/[command] help' &cfor information!"
+        no-team-specified: "&cYou haven't specified a team! Use &6&o'/[command] help' &cfor information!"
+        no-faction-specified: "&cYou haven't specified a faction! Use &6&o'/[command] help' &cfor information!"
+    
+    
+    accepted: 
+        to-dueler: "&6&o[player] &ahas accepted your request!"
+        to-duelee: "&aYou have accepted &6&o[player]'s &areqest!"
+    
+    denied:
+        to-dueler: "&6&o[player] &chas denied your request!"
+        to-duelee: "&cYou have denied &6&o[player]'s &creqest!"
+ 
+    timeout:
+        to-dueler: "&cThe request you've sent to &6&o[player] &chas timed out!"
+        to-duelee: "&cThe request from &6&o[player] &chas timed out!"
+     
+    sender-already-has-request: "&cYou already have a pending request from &6&o[player]!"
+    target-already-has-request: "&6&o[player] &calready has a pending request!"
+    
+duels: 
+    
+    # If a player tries to perform an action during a duel that has been disabled
+    action-not-allowed: "&That action is disabled for this duel!"
+    
+    # Message sent to a killed player
+    death: "&cYou have been killed by &6&o[player]!"
+    
+    # Message sent to a killer
+    kill: "&aYou have killed &6&o[player]!"
+    
+    # Message announced to the server
+    announce-kill: "&6&o[target] &ahas been slaughtered by &6&o[killer]"
+    
+reload: 
+    success: "&aDuelPlus successfully reloaded with &6&o[map]&a map's by &6&o[executor]!"
+    failure: "&aDuelPlus failed to reload by &6&o[executor]!"

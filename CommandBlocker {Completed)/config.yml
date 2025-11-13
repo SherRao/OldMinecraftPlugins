@@ -1,0 +1,79 @@
+####################################
+#                                  #
+#   CommandBlocker - Config File   #
+#                                  #
+#       Developed by SherRao       #
+#                                  #  
+####################################
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '§' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+
+# Should CommandBlocker be enabled?
+#  (true/false)
+enabled: true
+
+
+# General configuration for command blocking
+commands:
+
+    # Should the command pre-processes be blocked?
+    #  (true/false)
+    enabled: true
+
+    # List of all commands to block
+    blocked:
+        - "/help"
+        - "/?"
+        - "/gamemode"
+        - "/version"
+        - "/icanhazbukkit"
+        - "/plugin"
+        - "/pl"
+
+    # Custom messages for each command listed above
+    #  (If you don't specify a message for a command, it will default to the bottom section's: 'general-blocked-message' value)
+    messages:
+        icanhazbukkit: "You're not a special snowflake! You aren't allowed to use that command!"
+        gamemode: "You aren't God! You aren't allowed that command!"    
+
+
+# General configuration for plugin-override-prefix blocking
+plugin-overrides:
+
+    # Should plugin-command-overrides be blocked?
+    # (Example -> "/minecraft:kill")
+    enabled: true
+
+    # List of all plugin-prefixes to try to block
+    blocked:
+    - "/bukkit:"
+    - "/minecraft:"
+
+# General configuration for sounds
+sounds:
+
+    # Should a sound be played to the player when they try to execute a blocked command?
+    #  (true/false)
+    play-sound-on-cmd-block:
+    
+    # Sound played to the player if the above option is set to 'true'
+    #  (Check link at the top of the file for Sound ID's)
+    sound: "ARROW_HIT"
+
+# General configuration for plugin messages
+messages:
+
+    # Sent when the player tries to execute a command that is disabled
+    general-blocked-message: "&cThat command is disabled!"
+
+    # When the first command argument is invalid
+    invalid-args: "Err, what?!? Did you mean '/cmdblock list' ?"
+    
+    # When there isn't a first argument 
+    not-enough-args: "Err, that's empty?!? Did you mean '/cmdblock list' ?"

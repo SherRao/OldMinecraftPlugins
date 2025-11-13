@@ -1,0 +1,36 @@
+name: UHCScoreboard
+version: 1.0.0
+description: A scoreboard for UHC games that displays information regarding the game
+author: SherRao
+
+main: tk.sherrao.bukkit.uhcsb.UHCScoreboard
+prefix: UHCSB
+
+database: false
+
+commands:
+    uhcsb:
+        description: General command to configure the UHCScoreboard
+        aliases: [ uhcscoreboard, uhcscore ] 
+        
+permissions:
+    uhcsb.*:
+        description: Access to all commands for this plugin
+        default: op
+        children: 
+            uhcsb.see: true
+            uhcsb.enable: true
+            uhcsb.disable: true
+    
+    uhcsb.see:
+        description: Enables access to see the scoreboard active
+        default: true
+    
+    uhcsb.enable:
+        description: Enables and displays the scoreboard
+        default: false
+        
+    uhcsb.disable:
+        description: Disabled and clears the scoreboard
+        default: false
+        

@@ -1,0 +1,17 @@
+name: Siege
+version: 1.1_MC-1.12.1
+description: Siege
+author: SherRao
+
+main: tk.sherrao.bukkit.siege.Siege
+prefix: Siege
+database: false
+
+depend: [ WorldEdit, WorldGuard ] 
+
+commands:
+    siege:
+        description: Base command for Siege
+        aliases: [ sg ] 
+        
+        

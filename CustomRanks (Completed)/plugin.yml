@@ -1,0 +1,52 @@
+name: CustomRanks
+version: 1.2.1
+description: Allows you to select a ranktree and upgrade all rank
+author: SherRao
+
+main: tk.sherrao.bukkit.customranks.CustomRanks
+prefix: CustomRanks
+depend: [ Vault, Essentials, GroupManager ]
+
+commands:
+    rank:
+        description: "Allows you to select your rank"
+        aliases: [ ranks ]
+
+    rankup:
+        description: "Allows you to upgrade your rank"
+        aliases: [ rankupgrade, ranksupgrade, ranksup ] 
+       
+    rankreset:
+        description: "Allows resetting everybody's ranksup"
+        aliases: [ "resetrank", "rr", "rankres", "rankrefresh", "rankreload" ]
+    
+    rankinfo:
+        description: "Allows displaying information regarding the plugin"
+        aliases: [ rankabout, ranksabout, ranksinfo, rankinformation, ranksinformation,  ]
+    
+    kit:
+        description: "Allows you to select a kit"
+        aliases: [ kits ] 
+
+    kits:
+        description: "Displays available kits to user"
+        
+    block:
+        description: "Allows /block"
+        aliases: [ ] 
+        
+    jump:
+        description: "Allows /jump"
+        aliases: [ hop, rabbit ] 
+        
+    strength:
+        description: "Allows /strength"
+        aliases: [ strong, bruno ] 
+        
+    speed:
+        description: "Allows /speed"
+        aliases: [ flyspeed, walkspeed, fspeed, wspeed, fast, sonic ]               
+       
+    eat:
+        description: "Allows /eat"
+        aliases: [ food, feed, homer ] 

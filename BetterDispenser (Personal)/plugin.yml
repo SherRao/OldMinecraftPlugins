@@ -1,0 +1,8 @@
+name: BetterDispenser
+version: 1.0_MC-1.14.3
+description: BetterDispenser
+author: SherRao
+
+main: tk.sherrao.spigot.betterdispenser.BetterDispenser
+prefix: BetterDispenser
+database: false

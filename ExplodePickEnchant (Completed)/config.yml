@@ -1,0 +1,76 @@
+###############################################
+#                                             #
+#    ExplosivePickaxeEnchant - Config File    #
+#                                             #
+#            Developed by SherRao             #
+#        Commissioned by McSetupSupport       #
+#                                             # 
+###############################################
+
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '§' symbol ) can be used for formatting 
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+# You can find a list of all usable block ids for Bukkit here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+
+
+# Display properties of the enchantment
+display:
+
+    # The display name of the enchantment ( e.g: on items, in enchantment table, etc... )
+    name: "Explosive Mining"
+    
+    # The default description of the enchantment
+    description: "Breaks all surrounding blocks in a radius"
+    
+# Other properties of the plugin
+values:
+
+    # The rarity of the enchantment in the world
+    #  ( 0 - 10 --> Never - Always )
+    rarity: 1
+    
+    # The maximum level of this enchantment
+    #  (1 - 5)
+    max_level: 5
+    
+    # Should this enchant be available to the enchanting table?
+    #  (true/false)
+    enchant_table: true
+    
+# Should you see an explosive particle when you mine?
+#  (true/false)
+displayExplosiveParticles: true
+    
+# Configuration for playing sounds
+sounds:
+    
+    # Should any sounds playing be enabled?
+    #  (true/false)
+    enabled: true
+    
+    # Should the selected sound be played to the miner?
+    #  (true/false)
+    playSoundToMiner: true
+  
+    # The sound that's played to the miner if the above option is 'true'
+    #  (Check the link at the start of the config for sound id's)
+    soundPlayedToMiner: "ORB_PICKUP"
+  
+    # Should the selected sound be played to any surrounding players?
+    #  (true/false)
+    playSoundToSurrounding: true
+    
+    # The sound that's played to any surrounding players if the above option is 'true'
+    #  (Check the link at the start of the config for sound id's)
+    soundPlayerToSurrounding: "ORB_PICKUP"
+    
+# Blocks that shouldn't be broken in any circumstances
+#  (Check the link at the start of the config for block id's)
+blacklist:
+    - "OBSIDIAN"
+    - "BEDROCK"   
+  

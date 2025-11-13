@@ -1,0 +1,59 @@
+####################################
+#                                  #
+#    UHCScoreboard - Config File   #
+#                                  #
+#       Developed by SherRao       #
+#                                  # 
+####################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '�' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+
+
+# Should the UHCScoreboard plugin be enabled?
+#  (true/false)
+enabled: true
+
+
+# How long (in game-ticks) should the scoreboard be updated?
+#  (20 ticks = 1 second, 100 ticks = 5 seconds )
+updateInterval: 100
+
+# The display configuration of the scoreboard
+scoreboard:
+
+    # The top-most line of the scoreboard
+    title: "Test Scoreboard"
+    
+    # The displayed information for the scoreboard
+    #  (Use the links at the top of the config file for formatting options)
+    #  (Check the placeholders.txt file for placeholders)
+    entries:
+        - " "
+        - "&4========================"
+        - " "
+        - "&7Welcome to the server &o[display-name]!"
+        - "&7Ping: &a&o[ping]" 
+        - "&7Health; &a&o[health]"
+        - "&7IP Address: &a&o[ip]"
+        - " "
+        - "&7Players: &a&o[player-count]/[player-max-count]"
+        - " "
+        - "&4========================"
+        - " "
+        - "PvE Deaths: [pve] "
+        - "&7Kills [pve]"
+        - " &6[player-kill-0]"
+        - " &6[player-kill-1]"
+
+
+        
+        
+        
+        

@@ -1,0 +1,17 @@
+name: FactionsAddon
+version: 1.0.1
+description: FactionsAddon
+author: SherRao
+
+main: tk.sherrao.bukkit.facaddon.FactionsAddon
+prefix: FactionsAddon
+depend: [ Vault, Factions, MassiveCore ]
+
+database: false
+
+commands:
+    opsword:
+        description: This is an example commands
+        aliases: [ ex, eg, ep, ie, test ] 
+        
+        

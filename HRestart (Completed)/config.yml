@@ -1,0 +1,167 @@
+##############################
+#                            #
+#   HRestart - Config File   #
+#                            #
+#    Developed by SherRao    #
+#                            #  
+##############################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+# Color codes ( the '&' symbol ) can be used for formatting
+# You can learn the color codes here: https://minecraft.gamepedia.com/Formatting_codes
+# You can find a list of all usable sounds for Bukkit here: https://github.com/Bukkit/Bukkit/blob/master/src/main/java/org/bukkit/Sound.java
+#
+# ***************NOTE***************
+#     I have realized after making this plugin that I've spelt "maintainance" wrong,
+#     shut the fuck up and deal with it xD
+
+
+# Should HRestart be enabled?
+#  (true/false)
+enabled: true
+
+
+
+# The help menu ( Via '/restart help' )
+help-menu:
+    - "&4--{ &cHRestart - Developed by SherRao &4}-- "
+    - "&6&o/[alias] regular &b- Restarts the server into regular mode"
+    - "&6&o/[alias] maintainance &b- Restarts the server into maintainance mode"
+    - "&6&o/[alias] help &b- Displays this menu"
+    - ""
+    
+    
+
+# Global configuration for all time-related configuration 
+timings:
+
+    # IN SECONDS: The time that the server should restart AFTER THE SERVER STARTS 
+    #  ( restart time = server start time + restart-after seconds )
+    auto-restart-after: 60 #1200 
+    
+    
+    # IN SECONDS: The time that the server should restart AFTER THE /restart maintainance COMMAND GETS EXECUTED
+    #  (restart time = command execute time + restart-after seconds)
+    manual-restart-after: 900
+    
+    
+    # IN SECONDS: THe time that the server should restart AFTER THE /restart regular COMMAND GETS EXECUTED
+    #  (restart time = server start time + restart-after seconds)
+    maintainance-restart-after: 900
+    
+    
+    # List of all timings for announcements
+    # (NOTE: Any announcements not declared here will be ignored!)
+    declared-timings-ann: [ 600, 300, 60, 30, 10, 5, 4, 3, 2, 1 ]
+  
+    
+    # BEFORE RESTART IN SECONDS: Announcements made before the restart interval
+    announcements:   
+        600: "&4HRestart&7>> &c&oRestarting: 10 Minutes" 
+        300: "&4HRestart&7>> &c&oRestarting: 5 Minutes" 
+        60: "&4HRestart&7>> &c&oRestarting: 1 Minute"   
+        30: "&4HRestart&7>> &c&oRestarting: 30 Seconds"   
+        10: "&4HRestart&7>> &c&oRestarting: 10 Seconds"   
+        5: "&4HRestart&7>> &c&oRestarting: 5 Seconds" 
+        4: "&4HRestart&7>> &c&oRestarting: 4 Seconds"    
+        3: "&4HRestart&7>> &c&oRestarting: 3 Seconds"    
+        2: "&4HRestart&7>> &c&oRestarting: 2 Seconds"    
+        1: "&4HRestart&7>> &c&oRestarting: 1 Second"
+        
+    # List of all timings for sounds
+    # (NOTE: Any sounds not declared here will be ignored!)
+    declared-timings-sounds: [ 600, 300, 60, 30, 10, 5, 4, 3, 2, 1 ]
+    
+
+    # BEFORE RESTART IN SECONDS: Sounds made before the restart interval
+    # (Sound ID's can be found at the top of this file)
+    sounds:   
+        600: "ANVIL_USE" 
+        300: "ANVIL_USE" 
+        60: "ANVIL_USE" 
+        30: "ANVIL_USE" 
+        10: "ANVIL_USE" 
+        5: "ANVIL_USE" 
+        4: "ANVIL_USE" 
+        3: "ANVIL_USE"     
+        2: "ANVIL_USE" 
+        1: "ANVIL_USE"        
+           
+        
+
+# Global configuration for MOTD's 
+motd:
+    # When the server is running normally
+    # Changes after the server restarts
+    regular-mode:
+        lines:
+            first: "&c&o[1.X.X+] &4--{ &6&lServerName Network &4}--"
+            second: "&c&oSkyblock, Survival, Creative and more!"
+
+
+    # When the server is in maintainance mode
+    # Changes after the server restarts
+    maintainance-mode:
+        lines:
+            first: "&c&o[1.X.X+] &4--{ &6&lServerName Network &4}--"
+            second: "&c&oMaintainance Mode..."
+       
+            
+    # When the server is restarting
+    # Changes 'change-at' seconds before the server restarts
+    restarting:
+        # IN SECONDS: The time before the restart that the MOTD changes to this one
+        change-at: 30 
+        lines:
+            first: "&c&o[1.X.X+] &4--{ &6&lServerName Network &4}--"
+            second: "&c&oRestarting...."
+            
+            
+       
+# Global configuration for plugin-sounds  
+#  (Sound ID's can be found at the top of this file)
+sounds:
+
+    # Sounds played when a command tries to be executed by a player
+    command:
+    
+        success: 
+            restart-maintainance: "ANVIL_USE"
+            restart-regular: "ANVIL_USE"
+            help: "ARROW_HIT"
+            
+        failure:
+            restart-maintainance: "BAT_DEATH"
+            restart-regular: "BAT_DEATH"
+            help: "WITHER_SPAWN"
+            
+            
+
+# Global configuration for plugin-messages
+messages:
+
+    # Messages sent when a command tries to be executed by a command-sender (player, console, etc..)
+    command:
+    
+        # When the player hasn't used the command properly
+        wrong-command-usage: "&cSorry, but you haven't used the command properly! Try &6&o'/restart help'"
+    
+        # When the player doesn't have permission to use the command
+        no-perms: "7cSorry! But you don't have permission to do that!"
+        
+        # When the player successfully restarts the server via commands
+        #  "[restart-time" -> Time left until restart 
+        success:
+            restart-maintainance: "&aThe server has been scheduled to restart in [restart-time] into maintainance mode!"
+            restart-regular: "&aThe server has been scheduled to restart in [restart-time] into restart mode!"
+        
+        # When the player fails to restart the server via commands
+        #  "[restart-time" -> Time left until restart
+        #  "[executor]" -> The player who scheduled the server to restart 
+        #  "[mode]" -> The mode the server will startup in next 
+        failure:
+            restart-maintainance: "&aThe server has already been scheduled to restart in [restart-time] into [mode] mode by [executor]!"
+            restart-regular: "&aThe server has already been scheduled to restart in [restart-time] into [mode] mode by [executor]!"

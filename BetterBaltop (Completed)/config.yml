@@ -1,0 +1,100 @@
+###########################################
+#                                         #
+#        BetterBaltop - Config File       #
+#                                         #
+#          Developed by SherRao           #
+#                                         #  
+###########################################
+#
+#
+# <--- Anything with this before it means it is a comment, it can be changed to your liking
+# You can even add your own comments!
+#
+#
+# [String/Color Codes]
+# Color codes (the '&' symbol) can be used for formatting in strings
+# You can find a list of all color codes here: http://wiki.ess3.net/mc/
+# 
+#
+# [Sound ID's] 
+# Sound ID's can be used where necessary 
+# You can find Sound ID's for each Minecraft version here:
+#
+# (1.7/1.8) https://jd.bukkit.org/org/bukkit/Sound.html 
+# (1.9) https://web.archive.org/web/20150919025029/https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+# (Latest) https://hub.spigotmc.org/javadocs/spigot#
+#
+#
+# [Block/Item ID's]
+# Sound/Block ID's can be used where necessary
+# You can find Block/Sound ID's for each item/block here: https://jd.bukkit.org/org/bukkit/Material.html
+#
+
+# Should the plugin be enabled?
+#  Acceptable = [true|false]
+enabled: true
+
+# Should the plugin log all messages or just error messages to the console?
+#  Acceptable = [true|false]
+verbose: true
+
+###############################################
+# Global configuration for the baltop command #
+###############################################
+baltop-command: 
+
+    # If two /baltop commands are executed within this time period, it will only update the balances once, 
+    # and not after every command 
+    #  Acceptable = [Time (Seconds)]
+    update-delay: 2
+
+    # Sound to be played on /baltop
+    #  Acceptable = [Sound ID's]
+    sound: "ANVIL_USE"
+    
+    # The format of the displayed menu
+    #  Acceptable = [String/Color Codes]
+    format:
+        - "&a======== &6&o[entries-per-page]/[page]/[total-entries] &6Richest Players &a======" 
+        - ""
+        - "[entries]"
+        - "&b&lTotal >> &b&o&l[total-server-money]"
+        - ""
+        - "&a=================================="
+
+    # The format of an entry
+    #  Acceptable = [String/Color Codes]
+    entry-format: "&6[[position]] [display-name] >> &b&o[balance]"
+
+    # Amount of entries per page
+    #  Acceptable = [Whole Number]
+    entries-per-page: 10
+
+
+##########################################
+# Global configuration for plugin-sounds #
+##########################################
+#
+#  Acceptable = [Sound ID's]
+sounds:
+
+    # When the player doesn't have permission to use the command
+    no-perms: "BAT_DEATH"
+
+    # When a command argument is suppose to be a number but isn't
+    not-a-number: "ANVIL_BREAK"
+
+
+############################################
+# Global configuration for plugin-messages #
+############################################
+#
+#  Acceptable = [String/Color Codes]
+messages:
+
+    # When the player doesn't have permission to use the command
+    no-perms: "&a You don't have permission to do that!"
+    
+   # When a command argument is suppose to be a number but isn't
+    not-a-number: "&aThat isn't a page number!"
+        
